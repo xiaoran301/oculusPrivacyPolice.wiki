@@ -16,7 +16,7 @@ Welcome to the oculusPrivacyPolice wiki!
 <p><strong>Application</strong> means the software program provided by the Company downloaded by You on any electronic device, named [___APP_NAME___]</p>
 </li>
 <li>
-<p><strong>"Company"</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to [___COMPANY INFORMATION___]</p>
+<p><strong>"Company"</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to [Twoelite Studio]</p>
 </li>
 <li>
 <p><strong>"Country"</strong> refers to [___COMPANY_COUNTRY___].</p>
